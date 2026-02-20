@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decibel Defense - Support & Privacy</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif;
+            background: #020208;
+            color: #e0e0e0;
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        /* Ambient grid background */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background:
+                linear-gradient(rgba(0, 221, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0, 221, 255, 0.03) 1px, transparent 1px);
+            background-size: 40px 40px;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 48px 24px 80px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+
+        .title {
+            font-family: 'SF Mono', 'Menlo', 'Courier New', monospace;
+            font-size: 2.4rem;
+            font-weight: 900;
+            letter-spacing: 0.04em;
+            background: linear-gradient(135deg, #00ddff, #6644ff, #cc44aa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            font-family: 'SF Mono', 'Menlo', monospace;
+            font-size: 0.9rem;
+            color: #888;
+            letter-spacing: 0.1em;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-bottom: 48px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            font-family: 'SF Mono', 'Menlo', monospace;
+            font-size: 0.8rem;
+            color: #00ddff;
+            text-decoration: none;
+            padding: 8px 16px;
+            border: 1px solid rgba(0, 221, 255, 0.25);
+            border-radius: 8px;
+            transition: all 0.2s;
+        }
+
+        nav a:hover {
+            background: rgba(0, 221, 255, 0.1);
+            border-color: #00ddff;
+            box-shadow: 0 0 12px rgba(0, 221, 255, 0.2);
+        }
+
+        /* Sections */
+        section {
+            margin-bottom: 48px;
+        }
+
+        h2 {
+            font-family: 'SF Mono', 'Menlo', monospace;
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #00ddff;
+            margin-bottom: 16px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid rgba(0, 221, 255, 0.15);
+        }
+
+        h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            color: #cc88ff;
+            margin: 20px 0 8px;
+        }
+
+        p {
+            margin-bottom: 12px;
+            color: #c0c0c0;
+        }
+
+        ul {
+            margin: 12px 0;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 6px;
+            color: #c0c0c0;
+        }
+
+        li::marker {
+            color: #00ddff;
+        }
+
+        a {
+            color: #00ddff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Feature cards */
+        .features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin: 16px 0;
+        }
+
+        .feature {
+            padding: 16px;
+            border: 1px solid rgba(0, 221, 255, 0.12);
+            border-radius: 10px;
+            background: rgba(0, 221, 255, 0.03);
+        }
+
+        .feature strong {
+            font-family: 'SF Mono', 'Menlo', monospace;
+            font-size: 0.85rem;
+            color: #00ddff;
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .feature span {
+            font-size: 0.85rem;
+            color: #999;
+        }
+
+        /* Privacy highlight */
+        .privacy-highlight {
+            padding: 20px;
+            border: 1px solid rgba(68, 255, 68, 0.2);
+            border-radius: 10px;
+            background: rgba(68, 255, 68, 0.04);
+            margin: 16px 0;
+        }
+
+        .privacy-highlight strong {
+            color: #44ff44;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding-top: 32px;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            color: #555;
+            font-size: 0.8rem;
+        }
+
+        footer span {
+            color: #666;
+        }
+
+        /* Responsive */
+        @media (max-width: 520px) {
+            .title { font-size: 1.8rem; }
+            .features { grid-template-columns: 1fr; }
+            nav { flex-direction: column; align-items: center; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <header class="header">
+            <h1 class="title">DECIBEL DEFENSE</h1>
+            <p class="subtitle">TUNE TOWERS. DESTROY SIGNALS.</p>
+        </header>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#support">Support</a>
+            <a href="#privacy">Privacy Policy</a>
+        </nav>
+
+        <!-- About -->
+        <section id="about">
+            <h2>About the Game</h2>
+            <p>Decibel Defense is a tower defense game built on real audio physics. Place towers that emit sound frequencies, tune them to match enemy wavelengths, and use constructive wave interference to deal maximum damage.</p>
+
+            <div class="features">
+                <div class="feature">
+                    <strong>8 Towers</strong>
+                    <span>Each with unique frequency ranges and special abilities</span>
+                </div>
+                <div class="feature">
+                    <strong>4 Bosses</strong>
+                    <span>Phantom Conductor, Feedback Loop, Distortion King, and more</span>
+                </div>
+                <div class="feature">
+                    <strong>9 Levels</strong>
+                    <span>From Recording Studio to The Mastering Suite + Endless Mode</span>
+                </div>
+                <div class="feature">
+                    <strong>Real Audio</strong>
+                    <span>Live synthesis via AVAudioEngine with haptic feedback</span>
+                </div>
+            </div>
+
+            <p>Zero ads. Zero in-app purchases. Zero data collection. No internet required.</p>
+        </section>
+
+        <!-- Support -->
+        <section id="support">
+            <h2>Support</h2>
+            <p>If you encounter any issues with Decibel Defense or have feedback, please reach out:</p>
+
+            <h3>Contact</h3>
+            <p>Email: <a href="mailto:support@chrismarsh.com">support@chrismarsh.com</a></p>
+
+            <h3>Common Questions</h3>
+            <ul>
+                <li><strong>How do I deal more damage?</strong> Match your tower's frequency to the enemy's wavelength. The closer the frequency match, the more constructive interference and damage.</li>
+                <li><strong>Why does my tower do zero damage?</strong> Your tower's frequency is too far from the enemy's wavelength, causing destructive interference. Adjust the frequency slider in the mixer panel.</li>
+                <li><strong>How do I unlock new levels?</strong> Complete the previous level to unlock the next one. Stars are awarded based on remaining lives.</li>
+                <li><strong>Does the game require internet?</strong> No. Decibel Defense is fully offline.</li>
+                <li><strong>How do I reset my progress?</strong> Go to Settings from the main menu and tap "Reset Progress".</li>
+            </ul>
+
+            <h3>System Requirements</h3>
+            <ul>
+                <li>iOS 17.0 or later</li>
+                <li>iPhone or iPad</li>
+                <li>Approximately 50 MB of storage</li>
+            </ul>
+        </section>
+
+        <!-- Privacy Policy -->
+        <section id="privacy">
+            <h2>Privacy Policy</h2>
+            <p><em>Last updated: February 2026</em></p>
+
+            <div class="privacy-highlight">
+                <strong>Decibel Defense does not collect, store, or transmit any personal data.</strong>
+            </div>
+
+            <h3>Data Collection</h3>
+            <p>Decibel Defense does not collect any personal information. The app does not use analytics, tracking, advertising SDKs, or any third-party services that collect data.</p>
+
+            <h3>Local Storage</h3>
+            <p>The app uses UserDefaults (on-device storage) solely to save your game progress, settings preferences, and level completion status. This data never leaves your device and is not accessible to anyone other than you.</p>
+
+            <h3>Network Access</h3>
+            <p>Decibel Defense does not make any network requests. The app functions entirely offline and does not communicate with any servers.</p>
+
+            <h3>Third-Party Services</h3>
+            <p>The app contains zero third-party SDKs, frameworks, or services. All code is first-party.</p>
+
+            <h3>Children's Privacy</h3>
+            <p>Decibel Defense does not collect any data from any user, including children. The app is rated 4+ and is safe for all ages.</p>
+
+            <h3>Changes to This Policy</h3>
+            <p>If this privacy policy changes, the updated version will be posted on this page with a revised date. Given that the app collects no data, changes are unlikely.</p>
+
+            <h3>Contact</h3>
+            <p>Questions about this privacy policy can be directed to: <a href="mailto:support@chrismarsh.com">support@chrismarsh.com</a></p>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Chris Marsh. All rights reserved.</p>
+            <p><span>Decibel Defense is an independent game. Not affiliated with any audio equipment manufacturer.</span></p>
+        </footer>
+
+    </div>
+</body>
+</html>
