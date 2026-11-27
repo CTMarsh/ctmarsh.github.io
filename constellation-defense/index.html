@@ -3,83 +3,148 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Constellation Defense - Support &amp; Privacy</title>
-<meta name="description" content="Support and privacy policy for Constellation Defense, a premium 3D cosmic base-defence game for iPhone and iPad.">
+<title>Constellation Defense</title>
+<meta name="description" content="Constellation Defense: build, link, defend the stars. A premium 3D base-defence game for iPhone and iPad. No adverts, plays offline.">
+<meta property="og:title" content="Constellation Defense">
+<meta property="og:description" content="Build, link, defend the stars. A premium 3D base-defence game for iPhone and iPad.">
+<meta property="og:image" content="https://ctmarsh.github.io/constellation-defense/img/iphone-01-links.jpg">
+<meta name="theme-color" content="#110b2e">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
   body {
     font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif;
     background: radial-gradient(ellipse at 50% -10%, #2a1a5e 0%, #110b2e 45%, #05040f 100%) fixed;
-    color: #ddd8f0; line-height: 1.7; min-height: 100vh;
+    background-color: #05040f;
+    color: #ddd8f0; line-height: 1.7; min-height: 100vh; overflow-x: hidden;
   }
-  .container { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
-  header { text-align: center; margin-bottom: 40px; }
-  header img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 0 40px rgba(140, 110, 255, 0.45); margin-bottom: 20px; }
-  h1 { font-size: 2.2rem; font-weight: 800; letter-spacing: 0.02em;
+  .container { max-width: 880px; margin: 0 auto; padding: 48px 16px 80px; }
+  header { text-align: center; margin-bottom: 32px; }
+  header img.icon { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 0 40px rgba(140, 110, 255, 0.45); margin-bottom: 20px; }
+  h1 { font-size: 2.4rem; font-weight: 800; letter-spacing: 0.02em; line-height: 1.2;
        background: linear-gradient(135deg, #9fe8ff, #a98bff, #ff8fd0); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
   .tagline { color: #9b93c4; letter-spacing: 0.08em; font-size: 0.9rem; text-transform: uppercase; margin-top: 6px; }
-  nav { display: flex; justify-content: center; gap: 8px; margin-bottom: 40px; flex-wrap: wrap; }
+  .lede { max-width: 620px; margin: 18px auto 0; font-size: 1.08rem; color: #d6cff2; }
+  .status { display: inline-block; max-width: 100%; margin-top: 18px; padding: 6px 14px; border-radius: 999px; font-size: 0.85rem;
+            color: #ffd27a; border: 1px solid rgba(255, 210, 122, 0.35); background: rgba(255, 210, 122, 0.08); }
+  nav { display: flex; justify-content: center; gap: 8px; margin: 0 0 32px; flex-wrap: wrap; }
   nav a { color: #b9a8ff; text-decoration: none; padding: 8px 16px; border: 1px solid rgba(169, 139, 255, 0.3); border-radius: 999px; font-size: 0.9rem; }
   nav a:hover { background: rgba(169, 139, 255, 0.12); }
+  .hero { margin: 0 0 40px; }
+  .hero img, .shots img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid rgba(169, 139, 255, 0.25); }
+  .hero img { box-shadow: 0 0 60px rgba(120, 90, 255, 0.28); }
+  figcaption { color: #8a83b0; font-size: 0.85rem; text-align: center; margin-top: 8px; }
   section { background: rgba(20, 14, 50, 0.6); border: 1px solid rgba(169, 139, 255, 0.18); border-radius: 18px; padding: 28px 24px; margin-bottom: 24px; }
-  h2 { font-size: 1.35rem; color: #fff; margin-bottom: 14px; }
+  h2 { font-size: 1.35rem; color: #fff; margin-bottom: 14px; line-height: 1.3; }
   h3 { font-size: 1.02rem; color: #e9e3ff; margin: 18px 0 4px; }
   p, li { color: #c9c2e6; }
   ul { padding-left: 20px; margin-top: 8px; }
   a { color: #9fe8ff; }
   .muted { color: #8a83b0; font-size: 0.88rem; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 16px; margin-top: 6px; }
+  .feature { background: rgba(10, 7, 30, 0.55); border: 1px solid rgba(169, 139, 255, 0.14); border-radius: 14px; padding: 18px; }
+  .feature h3 { margin: 0 0 6px; }
+  .feature p { font-size: 0.95rem; }
+  .feature .accent { display: block; width: 28px; height: 3px; border-radius: 2px; margin-bottom: 12px; }
+  .shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .shots figure { min-width: 0; }
+  @media (max-width: 600px) {
+    .container { padding-top: 32px; }
+    h1 { font-size: 1.9rem; }
+    section { padding: 22px 16px; }
+    .shots { grid-template-columns: minmax(0, 1fr); }
+  }
   footer { text-align: center; color: #6f6896; font-size: 0.85rem; margin-top: 40px; }
 </style>
 </head>
 <body>
 <div class="container">
   <header>
-    <img src="icon.png" alt="Constellation Defense app icon">
+    <img class="icon" src="icon.png" alt="Constellation Defense app icon">
     <h1>Constellation Defense</h1>
-    <div class="tagline">Cosmic base defence in 3D</div>
+    <div class="tagline">Build, link, defend the stars</div>
+    <p class="lede">The void is hungry, and your star base is the last light on the chart. Fly a nimble starship, mine the asteroid field and build the defences that stand between your base and the swarm.</p>
+    <div class="status">For iPhone and iPad &middot; in testing now</div>
   </header>
-  <nav><a href="#about">About</a><a href="#support">Support</a><a href="#privacy">Privacy Policy</a></nav>
+
+  <nav><a href="#about">About</a><a href="#screenshots">Screenshots</a><a href="#support">Support</a><a href="#privacy">Privacy Policy</a></nav>
+
+  <figure class="hero">
+    <img src="img/iphone-01-links.jpg" width="1400" height="644" alt="Turrets joined by glowing constellation lines around the star base, with the starship flying between them">
+    <figcaption>Turrets built near each other link into constellations and hit harder.</figcaption>
+  </figure>
 
   <section id="about">
     <h2>About the game</h2>
-    <p>Constellation Defense is a premium 3D base-defence game for iPhone and iPad. Pilot a starship around a living star map, harvest asteroids for stardust and ore, raise shield walls and turrets around your star base, and hold out against waves of void creatures arriving from new directions every run.</p>
-    <ul>
-      <li>A new map every run, with more attack paths as the waves build.</li>
-      <li>One-thumb controls: your ship aims and fires by itself.</li>
-      <li>No adverts, no tracking, no energy timers. Plays fully offline.</li>
-    </ul>
+    <p>Constellation Defense is a premium 3D base-defence game for iPhone and iPad. Every level is a new map, every wave comes from new directions, and where you build first decides whether the line holds.</p>
+    <div class="features" style="margin-top:18px">
+      <div class="feature"><span class="accent" style="background:#9fe8ff"></span><h3>Fly, gather, build</h3><p>Fly with one thumb while your ship aims and fires on its own. Mine asteroids for stardust and ore, then spend them on shield walls and turrets.</p></div>
+      <div class="feature"><span class="accent" style="background:#a98bff"></span><h3>Twelve linked turrets</h3><p>From the Prism and Sun Orb to Arc Spires, Nova Lances and the Dragon Flare. Build them close together and constellation links make each one stronger.</p></div>
+      <div class="feature"><span class="accent" style="background:#ff8fd0"></span><h3>Star strike</h3><p>When the swarm bunches up, call down a blast from above onto the biggest group of enemies on the map.</p></div>
+      <div class="feature"><span class="accent" style="background:#ff8a6b"></span><h3>The void swarm</h3><p>Drifters, Brutes, Spitters, flying Manta Wisps and Night Drakes, healers, shielders, Brood Mothers and the colossal Constellation Eater.</p></div>
+      <div class="feature"><span class="accent" style="background:#ffd27a"></span><h3>Endless levels, lasting upgrades</h3><p>Clear levels to earn starlight, then spend it on a permanent upgrade tree: tougher walls, stronger turrets, cheaper building and collector drones.</p></div>
+      <div class="feature"><span class="accent" style="background:#7fe8ff"></span><h3>Premium and fair</h3><p>No adverts, no tracking and no energy timers. It plays fully offline, with Game Center leaderboards if you want them and controller support.</p></div>
+    </div>
+  </section>
+
+  <section id="screenshots">
+    <h2>Screenshots</h2>
+    <div class="shots">
+      <figure><img src="img/iphone-02-swarm.jpg" width="1400" height="644" loading="lazy" alt="A swarm of void creatures closing in on the walls"><figcaption>The swarm arrives in packs from every side.</figcaption></figure>
+      <figure><img src="img/iphone-03-build.jpg" width="1400" height="644" loading="lazy" alt="The turret picker open on a build pad"><figcaption>Tap a pad to build or upgrade a turret.</figcaption></figure>
+      <figure><img src="img/iphone-04-upgrades.jpg" width="1400" height="644" loading="lazy" alt="The permanent upgrade tree with Defence, Offence and Economy branches"><figcaption>Spend starlight on lasting upgrades.</figcaption></figure>
+      <figure><img src="img/iphone-05-level-map.jpg" width="1400" height="644" loading="lazy" alt="The level map showing cleared and upcoming levels"><figcaption>Endless levels, each a little tougher.</figcaption></figure>
+      <figure><img src="img/iphone-06-skins.jpg" width="1400" height="644" loading="lazy" alt="Unlockable ships and star bases"><figcaption>Unlock new ships and star bases by playing.</figcaption></figure>
+      <figure><img src="img/iphone-07-title.jpg" width="1400" height="644" loading="lazy" alt="The title screen"><figcaption>The title screen.</figcaption></figure>
+    </div>
   </section>
 
   <section id="support">
     <h2>Support</h2>
-    <p>Found a bug, stuck on a wave, or have an idea? Email <a href="mailto:ctmarsh+cd@gmail.com?subject=Constellation%20Defense">ctmarsh+cd@gmail.com</a>. Please include your device model and iOS or iPadOS version.</p>
-    <h3>How do I move?</h3>
-    <p>Put your thumb anywhere on the left half of the screen and drag. A joystick appears under your thumb. Your ship fires at the nearest enemy automatically.</p>
-    <h3>How do I build walls and turrets?</h3>
-    <p>Fly onto a glowing build pad near your base. If you are carrying enough resources, the build starts straight away. Each wall costs a little more than the one before.</p>
+    <p>Found a bug, stuck on a level, or have an idea? Email <a href="mailto:ctmarsh+cd@gmail.com?subject=Constellation%20Defense">ctmarsh+cd@gmail.com</a>. Please include your device model and iOS or iPadOS version.</p>
+    <h3>How do I fly?</h3>
+    <p>Put your thumb anywhere on the left half of the screen and drag. Your ship fires by itself: at enemies first, otherwise at the nearest asteroid.</p>
     <h3>Where do resources come from?</h3>
-    <p>Shoot asteroids for stardust and ore, and collect what defeated enemies drop. Void essence comes from enemies.</p>
+    <p>Shoot asteroids for stardust and ore, and collect the void essence that defeated enemies drop. Fly over what they leave behind to pick it up.</p>
+    <h3>How do I build walls and turrets?</h3>
+    <p>Fly onto a glowing pad beside your base to raise a shield wall on that side. Tap a turret pad to build or upgrade a turret; this works even while the game is paused.</p>
+    <h3>What are the lines between my turrets?</h3>
+    <p>Constellation links. Turrets built close together join up, and each link makes both turrets hit harder. A turret can hold a few links at most.</p>
+    <h3>How do I use the Star strike?</h3>
+    <p>From level 2, the Strike button on the right fills up over time. Tap it once it is full and a blast lands on the biggest group of enemies a moment later.</p>
+    <h3>What is starlight for?</h3>
+    <p>You earn starlight by clearing levels (and a little for the waves you survive if a level is lost). Spend it in Upgrades on the title screen. Upgrades last for good and apply from the next level you start.</p>
+    <h3>How do I get new ships and star bases?</h3>
+    <p>They unlock as you play, for example by clearing levels, defeating a boss or destroying enough void creatures. The skins screen shows what each one needs.</p>
+    <h3>Can I see the whole map or speed things up?</h3>
+    <p>Pinch to zoom out. The 1&times; to 4&times; buttons speed up the action, and you can send the next wave early.</p>
+    <h3>What happens if I leave in the middle of a level?</h3>
+    <p>Your run is saved, so you can carry on where you left off.</p>
+    <h3>Can I play with a game controller?</h3>
+    <p>Yes. The left stick flies the ship, A fires the Star strike, B pauses, the shoulder buttons change the speed and the Menu button opens the menu.</p>
     <h3>Does the game need the internet?</h3>
-    <p>No. Constellation Defense plays entirely offline.</p>
+    <p>No. Constellation Defense plays fully offline. Only the Game Center leaderboards need a connection.</p>
     <h3>Which devices are supported?</h3>
     <p>Recent iPhone and iPad models running iOS or iPadOS 27.2 or later.</p>
   </section>
 
   <section id="privacy">
     <h2>Privacy Policy</h2>
-    <p class="muted">Last updated: 20 November 2026</p>
+    <p class="muted">Last updated: 27 November 2026</p>
     <h3>The short version</h3>
-    <p>Constellation Defense does not collect, store or share any personal data. Nothing you do in the game leaves your device.</p>
+    <p>Constellation Defense does not collect, store or share any personal data. The only thing that ever leaves your device is your leaderboard scores, and only if you use Game Center.</p>
     <h3>Data collection</h3>
     <p>The app does not collect personal information, and contains no analytics, advertising, tracking or third-party SDKs.</p>
+    <h3>Game Center</h3>
+    <p>If you are signed in to Game Center, the game sends two scores to Apple's Game Center so they can appear on leaderboards: the highest level you have cleared and the number of void creatures you have destroyed. Game Center is run by Apple under Apple's own privacy policy, and other players may see your scores with your Game Center name. The game itself does not see or keep your Apple Account details. You can play without Game Center, or sign out in Settings &gt; Game Center.</p>
     <h3>Data stored on your device</h3>
-    <p>The game may save your progress and settings on your device so you can carry on where you left off. This stays on your device and is removed if you delete the app.</p>
+    <p>The game saves your progress, upgrades, records, unlocked looks, settings and any run in progress on your device so you can carry on where you left off. This stays on your device and is removed if you delete the app.</p>
     <h3>Network access</h3>
-    <p>The game does not connect to any server.</p>
+    <p>The game does not connect to any server of its own. The only network use is Game Center, if you are signed in.</p>
     <h3>Children</h3>
-    <p>Because no data is collected from anyone, no data is collected from children.</p>
+    <p>Because the game collects no data from anyone, it collects none from children.</p>
     <h3>Changes</h3>
-    <p>If a future version adds a feature that uses data (for example Game Center leaderboards), this policy will be updated first and the date above will change.</p>
+    <p>If a future version uses data in any new way, this policy will be updated first and the date above will change.</p>
     <h3>Contact</h3>
     <p>Questions about privacy: <a href="mailto:ctmarsh+cd@gmail.com?subject=Constellation%20Defense%20privacy">ctmarsh+cd@gmail.com</a></p>
   </section>
